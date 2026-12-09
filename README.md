@@ -25,3 +25,17 @@ curl -sS https://talrubin.github.io/.well-known/assetlinks.json
 curl -sSI https://talrubin.github.io/Yaniv/r/ | head -1
 adb shell pm get-app-links com.talrubin.yaniv          # → verified
 ```
+
+## Candy Factory
+
+| Path | Source |
+|---|---|
+| `/candy-factory/privacy.html` | `site/privacy.html` in [talrubin/candy-factory](https://github.com/talrubin/candy-factory) (private), copied here by hand |
+
+The game's Settings opens this page, and its Play listing names it as the privacy policy. Yaniv's
+`tools/publish-site.ps1` only adds and overwrites Yaniv's own files, so it leaves this folder alone.
+After changing the source, copy it here again and push.
+
+```sh
+curl -sSI https://talrubin.github.io/candy-factory/privacy.html | head -1
+```
