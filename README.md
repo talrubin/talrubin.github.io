@@ -58,6 +58,7 @@ curl -sSI https://talrubin.github.io/echoborn/privacy.html | head -1
 | Path | Source |
 |---|---|
 | `/crown-beyond-the-hills/privacy.html` | `docs/release/privacy.html` in [talrubin/the-last-kingdom](https://github.com/talrubin/the-last-kingdom) (private), copied here by hand |
+| `/crown-beyond-the-hills/licenses.html` | `docs/release/licenses.html` in the same repo, copied here by hand. The game's Settings card links it (`TitleScreen.LicensesUrl`) |
 
 The game's Settings (`TitleScreen.PrivacyUrl`) and its Play listing link this page. The old address,
 `apps.talrubin.com/apps/last-kingdom/privacy.html`, forwards here once a web build carries the forward.
