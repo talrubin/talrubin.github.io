@@ -52,3 +52,18 @@ its Play listing names it as the privacy policy. After changing it, update the d
 ```sh
 curl -sSI https://talrubin.github.io/echoborn/privacy.html | head -1
 ```
+
+## The Crown Beyond the Hills
+
+| Path | Source |
+|---|---|
+| `/crown-beyond-the-hills/privacy.html` | `docs/release/privacy.html` in [talrubin/the-last-kingdom](https://github.com/talrubin/the-last-kingdom) (private), copied here by hand |
+
+The game's Settings (`TitleScreen.PrivacyUrl`) and its Play listing link this page. The old address,
+`apps.talrubin.com/apps/last-kingdom/privacy.html`, forwards here once a web build carries the forward.
+After changing the source, copy it here again, update the date and push.
+
+```sh
+curl -sSI https://talrubin.github.io/crown-beyond-the-hills/privacy.html | head -1
+```
+
