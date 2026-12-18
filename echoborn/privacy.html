@@ -79,8 +79,8 @@
         linked to a random id made on your phone, not to your name. You can turn it off in
         Settings at any time.</li>
       <li>There are no ads, and the game never reads your phone's advertising id.</li>
-      <li>Settings → Delete my data deletes your saved game from Google Play Games and asks
-        PostHog to delete your usage data.</li>
+      <li>Settings → Delete my data deletes your saved game from Google Play Games, turns usage
+        data off and sends a request to delete the usage data this phone shared.</li>
     </ul>
   </section>
 
@@ -95,10 +95,11 @@
   <ul>
     <li>your story progress (the save file, with its backup copies);</li>
     <li>your comfort settings;</li>
-    <li>with Google Play Games: a sync record, which notes the cloud copy this phone last matched
-      and the play time counted on this phone;</li>
+    <li>with Google Play Games: a sync record, which notes the cloud copy this phone last matched,
+      the play time counted on this phone, and whether Delete my data stopped syncing;</li>
     <li>with usage data: your answer to the usage-data question, and once you choose Share, a
-      random install id and usage events waiting to be sent.</li>
+      random install id and usage events waiting to be sent. After Delete my data, the old
+      install id stays only inside the deletion request, until that request reaches PostHog.</li>
   </ul>
   <p>None of this is sent to us, except the usage events you agreed to share (below), each with
     the install id. The install id and your answer are never copied into Android's backup or into
@@ -151,7 +152,9 @@
   </table>
   <p>The events are linked to that install id, so they are not anonymous. They are not linked to
     your name, email, contacts, Play Games account or advertising id. PostHog is told not to build
-    a profile of you from them.</p>
+    a profile of you from them. The one exception is a deletion request (see "Deleting your
+    data"): it creates an empty record for the old install id, which we delete together with
+    that id's events.</p>
   <p>The game sends the events over an encrypted connection (HTTPS) to PostHog's EU cloud.
     PostHog receives your IP address when the data arrives, as any internet service does, but it
     discards it instead of storing it, and the game turns off PostHog's location lookup from it.
@@ -168,16 +171,18 @@
   <h2>Deleting your data</h2>
   <ul>
     <li><strong>In the game: Settings → Delete my data.</strong> It deletes this game's saved
-      game from Google Play Games and stops this phone from uploading it again until you sign in
-      again from Settings. It also turns usage data off, asks PostHog to delete the events linked
-      to this phone's install id, and gives the phone a new install id. Your progress on this
-      phone stays until you uninstall the game.</li>
+      game from Google Play Games and stops this phone from syncing with Play Games until you sign
+      in again from Settings. It also turns usage data off, deletes the events not sent yet and
+      forgets this phone's install id; a new one is made only if you choose Share again. If this
+      phone has shared usage data, it sends PostHog a deletion request for that install id, and we
+      delete the events linked to it at least once a month. Your progress on this phone stays
+      until you uninstall the game.</li>
     <li><strong>Usage data not sent yet:</strong> turning off Share usage data deletes it.</li>
     <li><strong>The saved game in Google Play Games:</strong> deleting it only in Google Play
       Games' own settings is not enough while ECHOBORN is installed and signed in, because the game
       uploads its save again at the next sync. Use Delete my data first, or uninstall ECHOBORN
-      first. A reinstall that brings the save back from Android backup uploads it again once you
-      are signed in.</li>
+      first. A reinstall that brings the save back from an Android backup made before you used
+      Delete my data uploads it again once you are signed in.</li>
     <li><strong>Achievements:</strong> Google keeps them. Delete them in Google Play Games' own
       settings, which can delete one game's data.</li>
     <li><strong>On your phone:</strong> uninstalling the game deletes every file it kept on the
