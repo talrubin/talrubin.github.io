@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.talrubin.yaniv",
       "sha256_cert_fingerprints": [
-        "4C:E6:BB:FB:4F:44:57:26:6E:12:5A:82:1C:E2:8D:A0:E7:2E:64:83:99:3A:54:92:6A:BC:12:A1:28:91:49:58"
+        "4C:E6:BB:FB:4F:44:57:26:6E:12:5A:82:1C:E2:8D:A0:E7:2E:64:83:99:3A:54:92:6A:BC:12:A1:28:91:49:58",
+        "61:81:81:01:8F:41:8E:37:A5:4C:33:56:E1:68:2B:A7:7F:D2:01:59:B8:2D:1E:C7:F1:37:8E:6F:17:C8:3B:C8"
       ]
     }
   }
