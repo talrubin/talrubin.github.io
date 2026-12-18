@@ -39,3 +39,16 @@ After changing the source, copy it here again and push.
 ```sh
 curl -sSI https://talrubin.github.io/candy-factory/privacy.html | head -1
 ```
+
+## ECHOBORN
+
+| Path | Source |
+|---|---|
+| `/echoborn/privacy.html` | `docs/privacy-policy-draft.md` in [Wuldi1/EchoBorn](https://github.com/Wuldi1/EchoBorn) (private), written here by hand |
+
+The game's usage-data question and Settings will link this page (`UsageAnalytics.PRIVACY_URL`), and
+its Play listing names it as the privacy policy. After changing it, update the date at the top and push.
+
+```sh
+curl -sSI https://talrubin.github.io/echoborn/privacy.html | head -1
+```
