@@ -31,6 +31,7 @@ adb shell pm get-app-links com.talrubin.yaniv          # → verified
 | Path | Source |
 |---|---|
 | `/candy-factory/privacy.html` | `site/privacy.html` in [talrubin/candy-factory](https://github.com/talrubin/candy-factory) (private), copied here by hand |
+| `/candy-factory/licenses.html` | `site/licenses.html` in the same repo, made by its `tools/licenses_page.sh` from the in-game Licenses popup, copied here by hand |
 
 The game's Settings opens this page, and its Play listing names it as the privacy policy. Yaniv's
 `tools/publish-site.ps1` only adds and overwrites Yaniv's own files, so it leaves this folder alone.
