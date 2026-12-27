@@ -25,7 +25,7 @@
 <main>
 
 <h1>Yaniv — Privacy Policy</h1>
-<p class="updated">Last updated 23 December 2026</p>
+<p class="updated">Last updated 27 December 2026</p>
 
 <p>Yaniv is a card game published by Tal Rubin. This policy describes exactly what the app stores
 about you, where it goes, and how to get rid of it. It is written to be checkable rather than
@@ -167,7 +167,7 @@ not to send crash reports, uninstalling the app is the way to stop them.</p>
 <em>Share usage data</em>. It starts <strong>off</strong>. Nothing in this paragraph happens until
 you turn it on, and turning it off again stops it.</p>
 
-<p>While it is on, Unity's <strong>Analytics</strong> service receives these eighteen events and nothing
+<p>While it is on, Unity's <strong>Analytics</strong> service receives these twenty events and nothing
 else:</p>
 
 <div class="scroll">
@@ -191,6 +191,8 @@ else:</p>
 <tr><td><code>quest_claimed</code></td><td>That you collected a daily quest: which quest, as a number. Never the day</td></tr>
 <tr><td><code>achievement_earned</code></td><td>That you earned an achievement: which one, as a number</td></tr>
 <tr><td><code>challenge_finished</code></td><td>That you finished today's table: whether you won, how many rounds it ran, and whether it was your first finished table that day. Never the day</td></tr>
+<tr><td><code>connection_lost</code></td><td>That an online or nearby match was cut off: which of the two, whether you were hosting, the cause as one of four fixed words (your own connection, the host's, you were taken out of the room, or the room was closed), how many seconds you had not heard from the host, and whether, in the minute before, the app had been off screen or your phone had lost or changed its network. Never which network</td></tr>
+<tr><td><code>connection_recovered</code></td><td>That a match came back after you had not heard from its host for a few seconds: online or nearby, how many seconds it took, and whether the app was off screen or your phone lost or changed its network meanwhile</td></tr>
 </table>
 </div>
 
