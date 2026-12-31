@@ -25,7 +25,7 @@
 <main>
 
 <h1>Yaniv — Privacy Policy</h1>
-<p class="updated">Last updated 27 December 2026</p>
+<p class="updated">Last updated 29 December 2026</p>
 
 <p>Yaniv is a card game published by Tal Rubin. This policy describes exactly what the app stores
 about you, where it goes, and how to get rid of it. It is written to be checkable rather than
@@ -81,9 +81,9 @@ recently met is never uploaded or synced either.</p>
 <tr><td>Your interrupted table, while you host: each seat's display name and score, whether it is out and whether a person or a bot plays it, the seat credentials you issued, the scores of every round, the table's rules, the room and table ids, when it was saved, and a digest of your player ID; never cards</td><td><code>yaniv_match_resume</code></td><td>So you can reopen it as a new room. It is deleted when that table ends or is discarded, and once it is 24&nbsp;hours old it is ignored and deleted the next time the app opens</td></tr>
 <tr><td>Your match record: Yaniv calls, successful calls, Asafs caught, Asafs suffered and your best round (the most points the other players took in one round you won)</td><td><code>yaniv_calls</code>, <code>yaniv_calls_won</code>, <code>yaniv_asafs_caught</code>, <code>yaniv_asafs_suffered</code>, <code>yaniv_best_round</code></td><td>Your profile and progress</td></tr>
 <tr><td>Your last 20 matches: when each ended, whether it was against bots, online or nearby, how many players sat at it, how many rounds it ran, whether you won, your final score and your placing. No other player's name or ID</td><td><code>yaniv_history</code></td><td>The recent matches on your profile</td></tr>
-<tr><td>Your XP: one number, the total your finished matches, daily rewards, daily quests, today's tables, achievements, the first step of each event, and any reward item you already owned (paid as XP instead) have earned, which your level is worked out from</td><td><code>yaniv_xp</code></td><td>Your level on the home screen and your profile</td></tr>
+<tr><td>Your XP: one number, the total your finished matches, daily rewards, daily quests, today's tables, achievements, the first and last steps of each event, and any reward item you already owned (paid as XP instead) have earned, which your level is worked out from</td><td><code>yaniv_xp</code></td><td>Your level on the home screen and your profile</td></tr>
 <tr><td>The daily reward calendar: how many days you have claimed in all, and the day of your last claim</td><td><code>yaniv_daily_claims</code>, <code>yaniv_daily_last</code></td><td>Knowing whether today's reward is waiting, and which day of the week comes next</td></tr>
-<tr><td>Your cosmetics: the card back, table, avatar, frame and announcement effect you have equipped, and the ids of the cosmetic items you own: the ones the daily rewards and events gave you</td><td><code>yaniv_skin_cardback</code>, <code>yaniv_skin_table</code>, <code>yaniv_skin_avatar</code>, <code>yaniv_skin_frame</code>, <code>yaniv_skin_announce</code>, <code>yaniv_skins_owned</code></td><td>Drawing your table and cards the way you chose, and knowing which items are yours</td></tr>
+<tr><td>Your cosmetics: the style pack (its announcement effect, card back, table and sounds), avatar and frame you have equipped, the card back and table you had chosen in an earlier version, and the ids of the cosmetic items you own: the ones the daily rewards and events gave you</td><td><code>yaniv_skin_cardback</code>, <code>yaniv_skin_table</code>, <code>yaniv_skin_avatar</code>, <code>yaniv_skin_frame</code>, <code>yaniv_skin_announce</code>, <code>yaniv_skins_owned</code></td><td>Drawing your table and cards and playing the sounds the way you chose, and knowing which items are yours</td></tr>
 <tr><td>Your announcement-effect switches: whether a called Yaniv or a caught Asaf plays its effect at all, and whether other players' effects play</td><td><code>yaniv_fx</code>, <code>yaniv_fx_others</code></td><td>Showing the effects you asked for, and only those</td></tr>
 <tr><td>Your accessibility switches: four-colour suits, high contrast, large print cards, and whether calling Yaniv asks for a second tap</td><td><code>yaniv_four_colour</code>, <code>yaniv_high_contrast</code>, <code>yaniv_large_cards</code>, <code>yaniv_confirm_yaniv</code></td><td>Showing the game and answering your taps the way you asked</td></tr>
 <tr><td>Your event progress: which event, the matches you played while it ran, and which of its rewards you have collected</td><td><code>yaniv_event_no</code>, <code>yaniv_event_matches</code>, <code>yaniv_event_claimed</code></td><td>Showing how far you are in an event, and giving each of its rewards once</td></tr>
@@ -120,10 +120,10 @@ hosted by one of the players rather than by a server we run.</p>
       a generated guest name), how you are doing in the match, and — for as long as you share a room — your anonymous player ID, which the room service
       lists for every member of the room. The match traffic itself carries a per-match seat token
       instead of the ID.</li>
-  <li><strong>What you wear at the table</strong>: the ids of the card back, avatar, frame and
-      announcement effect you have equipped are sent to the other players of an online or nearby
+  <li><strong>What you wear at the table</strong>: the ids of the style pack, card back, avatar and
+      frame you have equipped are sent to the other players of an online or nearby
       match, so their boards can show them. An id only names an item of the game's collection (such
-      as <code>cardback.dune</code>); nothing else is sent with it, your player ID included, and it
+      as <code>cardback.magic</code>); nothing else is sent with it, your player ID included, and it
       goes nowhere but the other players at that match.</li>
   <li><strong>Room names</strong> are typed by whoever creates the room and are visible to anyone who
       can see that room in the public list. Do not put personal information in a room name.</li>
